@@ -1,0 +1,77 @@
+﻿namespace Project_Final
+{
+    public partial class Withdraw : Form
+    {
+        public Withdraw()
+        {
+            InitializeComponent();
+            labelBalance.Text = MyUtilities.account.getBalance().ToString();
+        }
+
+        private void Withdraw_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void panel1_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+
+        private void textWithdrawAmount_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button1_Click(object sender, EventArgs e, double withdraw)
+        {
+
+            double withdraw;
+            if (withdraw % 500 == 0)
+            {
+                withdraw = double.Parse(textWithdrawAmount.Text);
+            }
+            bool successful = MyUtilities.account.WithdrawAmount(withdraw);
+            if (string.IsNullOrWhiteSpace(textWithdrawAmount.Text))
+            {
+                MyUtilities.ShowErrorMessage("Please Enter an amount");
+            }
+            else if (successful)
+            {
+                this.Hide();
+                Homepagecs page = new Homepagecs();
+                page.Show();
+            }
+
+
+
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            Homepagecs homepagecs = new Homepagecs();
+            homepagecs.Show();
+        }
+
+        private void pictureBox2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button4_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+
+        private void button6_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+    }
+}

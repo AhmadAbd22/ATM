@@ -1,0 +1,90 @@
+﻿namespace Project_Final
+{
+    public partial class FastCash : Form
+    {
+        public FastCash()
+        {
+            InitializeComponent();
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            bool successful = MyUtilities.account.WithdrawAmount(500);
+            if (successful)
+            {
+                this.Hide();
+                Homepagecs page = new Homepagecs();
+                page.Show();
+            }
+        }
+
+        private void button4_Click(object sender, EventArgs e)
+        {
+            bool successful = MyUtilities.account.WithdrawAmount(1000);
+            if (successful)
+            {
+                this.Hide();
+                Homepagecs page = new Homepagecs();
+                page.Show();
+            }
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            bool successful = MyUtilities.account.WithdrawAmount(2000);
+            if (successful)
+            {
+                this.Hide();
+                Homepagecs page = new Homepagecs();
+                page.Show();
+            }
+        }
+
+        private void button6_Click(object sender, EventArgs e)
+        {
+            bool successful = MyUtilities.account.WithdrawAmount(5000);
+            if (successful)
+            {
+                this.Hide();
+                Homepagecs page = new Homepagecs();
+                page.Show();
+            }
+        }
+
+        private void button7_Click(object sender, EventArgs e)
+        {
+            bool successful = MyUtilities.account.WithdrawAmount(10000);
+            if (successful)
+            {
+                this.Hide();
+                Homepagecs page = new Homepagecs();
+                page.Show();
+            }
+        }
+
+        private void button8_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            Withdraw withdraw = new Withdraw();
+            withdraw.Show();
+        }
+
+        private void button9_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            Homepagecs homepagecs = new Homepagecs();
+            homepagecs.Show();
+
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+    }
+}

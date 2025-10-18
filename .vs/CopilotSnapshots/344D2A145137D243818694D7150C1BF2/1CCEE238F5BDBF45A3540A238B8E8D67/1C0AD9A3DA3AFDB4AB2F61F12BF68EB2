@@ -1,0 +1,139 @@
+﻿namespace Project_Final
+{
+
+    public partial class Form1 : Form
+    {
+
+        public Form1()
+        {
+            InitializeComponent();
+            accountNumberText.KeyDown += accountNumberText_KeyDown;
+            accountPinText.KeyDown += accountPinText_KeyDown;
+
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void accountNumberText_KeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.Enter)
+            {
+                e.SuppressKeyPress = true;
+                accountPinText.Focus();
+            }
+        }
+
+        private void accountPinText_KeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.Enter)
+            {
+                e.SuppressKeyPress = true;
+                LoginButton.PerformClick();
+            }
+        }
+
+        private void panel1_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void richTextBox3_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+
+        private void LoginButton_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                if (string.IsNullOrWhiteSpace(accountNumberText.Text) || string.IsNullOrWhiteSpace(accountPinText.Text))
+                {
+                    MyUtilities.ShowErrorMessage("Please fill out the fields first");
+                }
+                else
+                {
+                    int EnteredAccountNo = int.Parse(accountNumberText.Text);
+                    int EnteredPin = int.Parse(accountPinText.Text);
+
+                    Account account = PinVerify(EnteredAccountNo, EnteredPin);
+
+                    if (account != null)
+                    {
+                        MyUtilities.account = account;
+                        this.Hide();
+                        Homepagecs HomepageShow = new Homepagecs();
+                        HomepageShow.Show();
+                    }
+                    else
+                    {
+                        MyUtilities.ShowInfoMessage("Incorrect Account Number or PIN");
+                    }
+                }
+            }
+            catch (FormatException)
+            {
+                MyUtilities.ShowErrorMessage("Please enter valid numeric values for Account Number and PIN");
+            }
+        }
+
+        private Account PinVerify(int enteredAccountNo, int enteredPin)
+        {
+            foreach (var account in MyUtilities.accounts)
+            {
+                if (account.CheckPin(enteredPin, enteredAccountNo))
+                {
+                    return account;
+                }
+            }
+            return null;
+        }
+
+        private void textBox1_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void panel2_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void label3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void accountPinText_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox5_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button6_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+        private void pictureBox4_Click(object sender, EventArgs e)
+        {
+
+        }
+    }
+}

@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="ATM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="BalanceInquiry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FastCash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Homepagecs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PINChange.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Withdraw.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

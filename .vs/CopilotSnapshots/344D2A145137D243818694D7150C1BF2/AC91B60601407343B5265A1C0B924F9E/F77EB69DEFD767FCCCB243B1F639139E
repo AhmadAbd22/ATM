@@ -1,0 +1,116 @@
+﻿namespace Project_Final
+{
+    public partial class PINChange : Form
+    {
+        public PINChange()
+        {
+            InitializeComponent();
+            textCurrentPin.KeyDown += textCurrentPin_KeyDown;
+            textNewPIn.KeyDown += textNewPIn_KeyDown;
+            textConfirmPin.KeyDown += textConfirmPin_KeyDown;
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+
+        private void textCurrentPin_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textCurrentPin_KeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.Enter)
+            {
+                e.SuppressKeyPress = true;
+                textNewPIn.Focus();
+            }
+        }
+
+        private void textNewPIn_KeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.Enter)
+            {
+                e.SuppressKeyPress = true;
+                textConfirmPin.Focus();
+            }
+        }
+
+        private void textConfirmPin_KeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.Enter)
+            {
+                e.SuppressKeyPress = true;
+                buttonChangePIN.PerformClick();
+            }
+        }
+
+        private void buttonChangePIN_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                if (string.IsNullOrWhiteSpace(textCurrentPin.Text) || string.IsNullOrWhiteSpace(textNewPIn.Text) || string.IsNullOrWhiteSpace(textConfirmPin.Text))
+                {
+                    MyUtilities.ShowErrorMessage("Please fill out the fields first");
+                }
+                else
+                {
+                    if (textCurrentPin.Text == MyUtilities.account.getPin().ToString())
+                    {
+                        if (textNewPIn.Text == textConfirmPin.Text)
+                        {
+                            foreach (var account in MyUtilities.accounts)
+                            {
+                                if (account.getPin() == int.Parse(textCurrentPin.Text))
+                                {
+                                    account.ChangePin(int.Parse(textConfirmPin.Text));
+                                }
+                            }
+
+                            MyUtilities.ShowInfoMessage("PIN Changed successfully");
+                            this.Hide();
+                            Form1 login = new Form1();
+                            login.Show();
+                        }
+                        else
+                        {
+                            MyUtilities.ShowErrorMessage("New PIN don't match \n Please Enter the same PIN in the last two fields");
+                        }
+                    }
+                    else
+                    {
+                        MyUtilities.ShowErrorMessage("Incorrect PIN");
+                    }
+                }
+            }
+            catch (FormatException)
+            {
+                MyUtilities.ShowErrorMessage("Please enter valid numeric values for Account Number and PIN");
+            }
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            Homepagecs homepagecs = new Homepagecs();
+            homepagecs.Show();
+        }
+
+        private void panel2_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+
+        private void button6_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+    }
+}
