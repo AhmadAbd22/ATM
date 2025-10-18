@@ -1,37 +1,37 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Administrator\\Documents\\University Docs\\Semester 3\\OOP\\Project - OOP\\Project Final\\",
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\source\\repos\\ATM-Project\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|c:\\users\\administrator\\documents\\university docs\\semester 3\\oop\\project - oop\\project final\\fastcash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|solutionrelative:fastcash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|c:\\users\\administrator\\documents\\university docs\\semester 3\\oop\\project - oop\\project final\\withdraw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|solutionrelative:withdraw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|c:\\users\\administrator\\documents\\university docs\\semester 3\\oop\\project - oop\\project final\\balanceinquiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|solutionrelative:balanceinquiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|c:\\users\\administrator\\documents\\university docs\\semester 3\\oop\\project - oop\\project final\\pinchange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|solutionrelative:pinchange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|c:\\users\\administrator\\documents\\university docs\\semester 3\\oop\\project - oop\\project final\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|c:\\users\\administrator\\documents\\university docs\\semester 3\\oop\\project - oop\\project final\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|solutionrelative:account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|c:\\users\\administrator\\documents\\university docs\\semester 3\\oop\\project - oop\\project final\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|c:\\users\\administrator\\source\\repos\\atm-project\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|c:\\users\\administrator\\documents\\university docs\\semester 3\\oop\\project - oop\\project final\\myutilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|c:\\users\\administrator\\source\\repos\\atm-project\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|solutionrelative:account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|c:\\users\\administrator\\source\\repos\\atm-project\\fastcash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|solutionrelative:fastcash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|c:\\users\\administrator\\source\\repos\\atm-project\\withdraw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|solutionrelative:withdraw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|c:\\users\\administrator\\source\\repos\\atm-project\\balanceinquiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|solutionrelative:balanceinquiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|c:\\users\\administrator\\source\\repos\\atm-project\\pinchange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|solutionrelative:pinchange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|c:\\users\\administrator\\source\\repos\\atm-project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|c:\\users\\administrator\\source\\repos\\atm-project\\myutilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B2CA4CE6-FEF9-406C-8C26-6CA5D6AE9728}|Project Final.csproj|solutionrelative:myutilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -42,47 +42,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 18,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "BalanceInquiry.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\University Docs\\Semester 3\\OOP\\Project - OOP\\Project Final\\BalanceInquiry.cs",
-              "RelativeDocumentMoniker": "BalanceInquiry.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Documents\\University Docs\\Semester 3\\OOP\\Project - OOP\\Project Final\\BalanceInquiry.cs",
-              "RelativeToolTip": "BalanceInquiry.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAwwBgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T18:54:44.217Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "FastCash.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\University Docs\\Semester 3\\OOP\\Project - OOP\\Project Final\\FastCash.cs",
-              "RelativeDocumentMoniker": "FastCash.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Documents\\University Docs\\Semester 3\\OOP\\Project - OOP\\Project Final\\FastCash.cs",
-              "RelativeToolTip": "FastCash.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T18:54:40.498Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "PINChange.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\University Docs\\Semester 3\\OOP\\Project - OOP\\Project Final\\PINChange.cs",
-              "RelativeDocumentMoniker": "PINChange.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Documents\\University Docs\\Semester 3\\OOP\\Project - OOP\\Project Final\\PINChange.cs",
-              "RelativeToolTip": "PINChange.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T18:52:08.355Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
@@ -145,68 +106,102 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 4,
+              "Title": "BalanceInquiry.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\ATM-Project\\BalanceInquiry.cs",
+              "RelativeDocumentMoniker": "BalanceInquiry.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\ATM-Project\\BalanceInquiry.cs",
+              "RelativeToolTip": "BalanceInquiry.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAwwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T18:54:44.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FastCash.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\ATM-Project\\FastCash.cs",
+              "RelativeDocumentMoniker": "FastCash.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\ATM-Project\\FastCash.cs",
+              "RelativeToolTip": "FastCash.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA5wAkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T18:54:40.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PINChange.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\ATM-Project\\PINChange.cs",
+              "RelativeDocumentMoniker": "PINChange.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\ATM-Project\\PINChange.cs",
+              "RelativeToolTip": "PINChange.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T18:52:08.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Form1.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\University Docs\\Semester 3\\OOP\\Project - OOP\\Project Final\\Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\ATM-Project\\Form1.Designer.cs",
               "RelativeDocumentMoniker": "Form1.Designer.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Documents\\University Docs\\Semester 3\\OOP\\Project - OOP\\Project Final\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\ATM-Project\\Form1.Designer.cs",
               "RelativeToolTip": "Form1.Designer.cs",
-              "ViewState": "AgIAACUAAAAAAAAAAAAwwEEAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-18T18:51:22.038Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\University Docs\\Semester 3\\OOP\\Project - OOP\\Project Final\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\ATM-Project\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Documents\\University Docs\\Semester 3\\OOP\\Project - OOP\\Project Final\\Form1.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\ATM-Project\\Form1.cs",
               "RelativeToolTip": "Form1.cs",
               "ViewState": "AgIAAGUAAAAAAAAAAAAAAGUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T18:46:43.563Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-18T18:46:43.563Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "MyUtilities.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\University Docs\\Semester 3\\OOP\\Project - OOP\\Project Final\\MyUtilities.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\ATM-Project\\MyUtilities.cs",
               "RelativeDocumentMoniker": "MyUtilities.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Documents\\University Docs\\Semester 3\\OOP\\Project - OOP\\Project Final\\MyUtilities.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\ATM-Project\\MyUtilities.cs",
               "RelativeToolTip": "MyUtilities.cs",
               "ViewState": "AgIAABAAAAAAAAAAAAAMwB4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T18:46:32.02Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-18T18:46:32.02Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "Account.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\University Docs\\Semester 3\\OOP\\Project - OOP\\Project Final\\Account.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\ATM-Project\\Account.cs",
               "RelativeDocumentMoniker": "Account.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Documents\\University Docs\\Semester 3\\OOP\\Project - OOP\\Project Final\\Account.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\ATM-Project\\Account.cs",
               "RelativeToolTip": "Account.cs",
-              "ViewState": "AgIAAEsAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAwCcAAABHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-18T18:41:47.88Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Withdraw.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\University Docs\\Semester 3\\OOP\\Project - OOP\\Project Final\\Withdraw.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\ATM-Project\\Withdraw.cs",
               "RelativeDocumentMoniker": "Withdraw.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Documents\\University Docs\\Semester 3\\OOP\\Project - OOP\\Project Final\\Withdraw.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\ATM-Project\\Withdraw.cs",
               "RelativeToolTip": "Withdraw.cs",
               "ViewState": "AgIAAFoAAAAAAAAAAAA5wAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T18:41:31.505Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-18T18:41:31.505Z"
             }
           ]
         },

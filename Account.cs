@@ -3,7 +3,7 @@
     public class Account
     {
         private string Username;
-        private int AccountNumber;  // Changed from long to int to match usage
+        private int AccountNumber;  
         private double Balance;
         private int Pin;
         internal bool IsNullorEmpty;
@@ -22,7 +22,7 @@
             return Username;
         }
 
-        public int getAccountNumber()  // Changed return type from long to int
+        public int getAccountNumber()  
         {
             return AccountNumber;
         }
@@ -37,7 +37,7 @@
             return Pin;
         }
 
-        public bool CheckPin(int enteredPin, int enteredAccountNumber)  // Changed parameter type from long to int
+        public bool CheckPin(int enteredPin, int enteredAccountNumber) 
         {
             return Pin == enteredPin && AccountNumber == enteredAccountNumber;
         }
